@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Full verifier and local-rubric rewards for Harbor-managed SWE rollouts."""
 
 import asyncio

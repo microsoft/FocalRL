@@ -10,6 +10,9 @@ requires-python = ">=3.11"
 license = {file = "LICENSE"}
 dependencies = []
 
+[tool.setuptools]
+license-files = ["LICENSE", "NOTICE"]
+
 [tool.setuptools.packages.find]
 include = ["miles*", "miles_plugins*", "adaptive_branching*", "examples.fully_async*", "examples.train_infer_mismatch_helper*"]
 namespaces = true

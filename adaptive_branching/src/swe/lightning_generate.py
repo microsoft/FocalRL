@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Preserve complete SWE trajectories within the agent's model context."""
 
 from copy import copy

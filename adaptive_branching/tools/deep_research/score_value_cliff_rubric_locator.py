@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Locate one value-drop action and generate its local recovery rubric."""
 
 from __future__ import annotations

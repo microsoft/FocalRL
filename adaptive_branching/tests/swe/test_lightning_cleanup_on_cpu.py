@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Regression cases from the 2026-09-11 Verified cleanup incident."""
 
 import asyncio

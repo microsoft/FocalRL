@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Check publishable text for credentials, private endpoints and host identity.
 
 Findings contain file/line and rule names only; matched values are never printed.

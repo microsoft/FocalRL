@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """CPU-only tests for the short local-process agent horizon."""
 
 from __future__ import annotations

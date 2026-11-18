@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Full/Local replay without filesystem telemetry, including legacy artifacts."""
 
 import asyncio

@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Opt-in complete-chat token guard for local judges; never remove actions or rubrics."""
 
 from __future__ import annotations

@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Hard SWE reward vetoes, audited on newly generated tokens before scoring."""
 
 import os

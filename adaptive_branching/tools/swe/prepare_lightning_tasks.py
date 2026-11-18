@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Copy prepared R2E tasks into an isolated, network-disabled agent recipe.
 
 No images or dataset rows change; the separate verifier keeps its own policy.

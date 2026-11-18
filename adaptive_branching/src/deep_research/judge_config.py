@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Load the shared judge configuration used by training and evaluation."""
 
 from __future__ import annotations

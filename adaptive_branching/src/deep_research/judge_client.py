@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Minimal JSON client shared by the Value-Cliff locator and local judge."""
 
 from __future__ import annotations

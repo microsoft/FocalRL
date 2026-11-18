@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Locate a recoverable value-cliff action in a failed SWE trajectory."""
 
 from __future__ import annotations

@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """CPU-only tests for the LLM-judge reward function.
 
 These tests mock AsyncOpenAI so they never touch the network or a GPU. They

@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Select turn-capped keep5 trajectories without consulting their judge score."""
 
 from __future__ import annotations

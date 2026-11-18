@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Public evaluation inputs, failure policies, and resumable agent execution."""
 
 import asyncio

@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 # Anonymous release: site-specific launcher test omitted.
 import asyncio
 import importlib

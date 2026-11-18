@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Training termination markers shared by the Harbor adapter and SWE reward."""
 
 from typing import Any

@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Microsoft Grounding browse backend with Browser-LLM summarisation.
 
 This is the Miles session-server version of the old veRL browse tool.  It keeps

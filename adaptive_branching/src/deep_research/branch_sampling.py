@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Independent terminal-ORM groups from random or offline entropy-selected prefixes.
 
 These are controlled branching baselines, not reproductions of tree advantages.

@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """SGLang custom logit processors used by local evaluation clients."""
 
 from __future__ import annotations

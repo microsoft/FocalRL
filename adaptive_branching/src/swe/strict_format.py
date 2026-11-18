@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Validate the single Qwen SWE wire grammar, not a repaired/parsed reply.
 
 The fixed thinking template already supplies ``<think>\n`` in the prompt.

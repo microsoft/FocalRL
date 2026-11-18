@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Opt-in Lightning bridge for audited Full/Local training."""
 
 import json

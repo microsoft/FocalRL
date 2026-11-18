@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Evaluate Deep Research checkpoints on BrowseComp or GAIA-text.
 
 Run the shared search/browse agent, save its interaction trace, and judge its

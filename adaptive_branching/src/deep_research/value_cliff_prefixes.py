@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Validated data contract for value-cliff prefix replay."""
 
 from __future__ import annotations

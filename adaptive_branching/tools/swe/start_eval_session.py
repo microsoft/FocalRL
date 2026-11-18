@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Serve checkpoint evaluation sessions through an existing SGLang endpoint."""
 
 from __future__ import annotations

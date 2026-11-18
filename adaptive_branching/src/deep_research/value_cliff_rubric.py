@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Shared prompt suite and schemas for value-cliff localization and replay reward."""
 
 from __future__ import annotations

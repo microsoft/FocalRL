@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Exercise the real Miles reward centering with transport-only Ray stubs."""
 import importlib.util
 from pathlib import Path

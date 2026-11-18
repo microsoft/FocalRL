@@ -125,6 +125,20 @@ Evaluations save per-task results and support resuming interrupted runs. The [ev
 
 FocalRL builds on [Miles](https://github.com/radixark/miles) for rollout generation and policy optimization. We thank the Miles team for their open-source training framework, and the authors of OpenSeeker, RedSearcher, WebDancer, DeepDive, and SWE-Smith for making their work and data publicly available.
 
+## Contributing
+
+This project welcomes contributions and suggestions; see [CONTRIBUTING.md](CONTRIBUTING.md) for details.
+
+This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/). For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additional questions or comments.
+
+## Security
+
+Please do not report security vulnerabilities through public GitHub issues. Instead, follow the instructions in [SECURITY.md](SECURITY.md).
+
+## Trademarks
+
+This project may contain trademarks or logos for projects, products, or services. Authorized use of Microsoft trademarks or logos is subject to and must follow [Microsoft's Trademark & Brand Guidelines](https://www.microsoft.com/legal/intellectualproperty/trademarks/usage/general). Use of Microsoft trademarks or logos in modified versions of this project must not cause confusion or imply Microsoft sponsorship. Any use of third-party trademarks or logos are subject to those third-party's policies.
+
 ## License
 
-The code is distributed under the [Apache-2.0 license](LICENSE).
+FocalRL is licensed under the [MIT License](LICENSE). Third-party components included in this repository retain their respective licenses; see [NOTICE](NOTICE).

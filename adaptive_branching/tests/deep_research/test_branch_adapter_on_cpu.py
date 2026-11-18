@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Run the real adapter function with CPU session/agent doubles, without SGLang imports."""
 
 import ast

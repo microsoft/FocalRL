@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Score bounded value-cliff replays with their hidden recovery rubrics."""
 
 from __future__ import annotations

@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Attach SWE replay branches to mixed full-outcome groups."""
 
 from __future__ import annotations

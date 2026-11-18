@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 # Anonymous release: run the real process-group timeout check on Linux.
 """Boundary checks for native replay, including real CPU shell processes."""
 

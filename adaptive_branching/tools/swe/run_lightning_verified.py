@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """One attempt per SWE-bench task; durable starts prevent re-sampling on resume."""
 
 import argparse

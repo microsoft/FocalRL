@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Serpent web-search backend with the same agent contract as Microsoft search."""
 
 from __future__ import annotations

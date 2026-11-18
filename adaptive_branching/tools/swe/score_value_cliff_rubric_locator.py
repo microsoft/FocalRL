@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Run the GPT SWE value-cliff locator over prepared mixed pairs."""
 
 from __future__ import annotations

@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Create value-cliff local branches from matched full-rollout groups."""
 
 from __future__ import annotations

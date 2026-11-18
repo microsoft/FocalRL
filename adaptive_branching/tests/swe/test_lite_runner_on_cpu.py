@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Lite registration, dataset identity and one-attempt journal regression tests."""
 
 import asyncio

@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Small Microsoft Grounding search backend for Miles agentic rollout.
 
 This module intentionally avoids the old veRL ``BaseTool`` plumbing.  It keeps

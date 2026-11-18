@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Harbor host-process bridge for the standalone SWE Lightning ReAct loop."""
 
 import asyncio

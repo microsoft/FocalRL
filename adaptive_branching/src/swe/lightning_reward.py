@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Pinned Lightning reward shaping, separate from legacy SWE remove semantics."""
 
 from adaptive_branching.src.swe import lightning_reference as reference

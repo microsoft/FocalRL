@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Real Docker replay smoke with scripted completions and optional lifecycle gates.
 
 No GPU/model is used. Creates two isolated containers, checks source-to-replay

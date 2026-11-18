@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 import pytest
 
 from adaptive_branching.src.deep_research.judge_token_budget import (

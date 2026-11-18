@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """FocalRL training launcher. Preview by default; --launch uses an existing Ray cluster."""
 from __future__ import annotations
 

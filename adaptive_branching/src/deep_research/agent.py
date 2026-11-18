@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Sample ReAct-style OpenAI tool agent for Miles session-server rollout."""
 
 from __future__ import annotations

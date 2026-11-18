@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Aggregate value-cliff prefix rollouts without embedding full message histories."""
 
 from __future__ import annotations

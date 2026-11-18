@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Verified adapters using the RL loop, with explicit small/large budgets."""
 
 from adaptive_branching.src.swe.agent import AgentConfig

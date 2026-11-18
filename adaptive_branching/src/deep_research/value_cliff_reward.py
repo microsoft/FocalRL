@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Score value-cliff local groups with V6, V6 Plus, V7, or terminal rewards."""
 
 from __future__ import annotations

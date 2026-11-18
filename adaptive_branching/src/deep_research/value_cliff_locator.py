@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Locate the largest value-drop action in one failed trajectory."""
 
 from __future__ import annotations

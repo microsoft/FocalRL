@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Native-tool ReAct loop derived from the pinned Agent Lightning SWE-smith agent.
 
 Harbor owns sandbox lifetime and isolated grading; Miles owns token tracing.

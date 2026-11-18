@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Thinking/action separation, history retention, and training-token regressions."""
 
 import asyncio

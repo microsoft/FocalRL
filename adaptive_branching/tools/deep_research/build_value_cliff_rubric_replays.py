@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Extract bounded local replays at rubric-locator turns from one rollout shard."""
 
 from __future__ import annotations

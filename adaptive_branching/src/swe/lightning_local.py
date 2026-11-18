@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Full Lightning reward plus unpenalized local PRM; transport remains Harbor."""
 
 import asyncio

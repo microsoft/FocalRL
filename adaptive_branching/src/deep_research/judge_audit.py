@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Opt-in, per-attempt raw judge responses for offline diagnostics/distillation."""
 
 from __future__ import annotations

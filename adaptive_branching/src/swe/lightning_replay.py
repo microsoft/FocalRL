@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Native-tool replay accepted by matching command exit codes.
 
 New v3 artifacts omit filesystem fingerprints; v2 artifacts remain readable.

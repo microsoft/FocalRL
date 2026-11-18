@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Agent Lightning protocol adapted for thinking mode; see manifest.json and LICENSE."""
 
 import re

@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Small async-friendly SQLite string cache for rollout tools."""
 
 from __future__ import annotations

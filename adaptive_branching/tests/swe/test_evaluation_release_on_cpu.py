@@ -1,3 +1,6 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT license.
+
 """Evaluation service launch and default infrastructure failure handling."""
 
 import asyncio
