@@ -61,7 +61,7 @@ Resolved rates (%) with **Qwen3.5-4B**, trained directly from the base model:
 
 ## Data
 
-For Deep Research agents, we construct our training data from [OpenSeeker](https://github.com/PolarSeeker/OpenSeeker) (Du et al., 2026), [RedSearcher](https://github.com/RedSearchAgent/REDSearcher) (Chu et al., 2026), [WebDancer](https://arxiv.org/abs/2505.22648) (Wu et al., 2025), and [DeepDive](https://github.com/THUDM/DeepDive) (Lu et al., 2025a). For SWE agents, we use [SWE-Smith](https://github.com/SWE-bench/SWE-smith) (Yang et al., 2025) as the RL training data.
+For Deep Research agents, we construct our training data from [OpenSeeker](https://github.com/PolarSeeker/OpenSeeker) (Du et al., 2026), [RedSearcher](https://github.com/RedSearchAgent/REDSearcher) (Chu et al., 2026), [WebDancer](https://arxiv.org/abs/2505.22648) (Wu et al., 2025), [DeepDive](https://github.com/THUDM/DeepDive) (Lu et al., 2025a), and [WebSailor](https://arxiv.org/abs/2507.02592) (Li et al., 2025). For SWE agents, we use [SWE-Smith](https://github.com/SWE-bench/SWE-smith) (Yang et al., 2025) as the RL training data.
 
 ## Getting Started
 
@@ -123,7 +123,7 @@ Evaluations save per-task results and support resuming interrupted runs. The [ev
 
 ## Acknowledgements
 
-FocalRL builds on [Miles](https://github.com/radixark/miles) for rollout generation and policy optimization. We thank the Miles team for their open-source training framework, and the authors of OpenSeeker, RedSearcher, WebDancer, DeepDive, and SWE-Smith for making their work and data publicly available.
+FocalRL builds on [Miles](https://github.com/radixark/miles) for rollout generation and policy optimization. We thank the Miles team for their open-source training framework, and the authors of OpenSeeker, RedSearcher, WebDancer, DeepDive, WebSailor, and SWE-Smith for making their work and data publicly available.
 
 ## Contributing
 
