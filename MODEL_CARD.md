@@ -1,6 +1,6 @@
 # FocalRL-9B and FocalRL-4B
 
-Last Updated: 08-Dec-2026
+Last Updated: 26-Dec-2026
 
 ## Model summary
 
@@ -17,7 +17,7 @@ Last Updated: 08-Dec-2026
 | **Release date** | 08-Dec-2026 (Release date in the EU: same) |
 | **License** | Open source (Apache License 2.0 for model weights; MIT License for training and evaluation code) |
 | **Model dependencies** | [Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B), [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) |
-| **Additional related assets** | Training and evaluation code: [microsoft/FocalRL](https://github.com/microsoft/FocalRL) (public GitHub repository; Microsoft contributions under MIT License, third-party components retain their respective upstream licenses per `NOTICE`). Model checkpoints: [FocalRL-9B](https://huggingface.co/XingYing-stack/FocalRL-9B) and [FocalRL-4B](https://huggingface.co/XingYing-stack/FocalRL-4B) on Hugging Face (Apache License 2.0). Technical paper: *Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning* (link to be added upon publication). |
+| **Additional related assets** | Training and evaluation code: [microsoft/FocalRL](https://github.com/microsoft/FocalRL) (public GitHub repository; Microsoft contributions under MIT License, third-party components retain their respective upstream licenses per `NOTICE`). Model checkpoints: [FocalRL-9B](https://huggingface.co/XingYing-stack/FocalRL-9B) and [FocalRL-4B](https://huggingface.co/XingYing-stack/FocalRL-4B) on Hugging Face (Apache License 2.0). Technical paper: [*Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning*](https://arxiv.org/abs/2612.37570) (arXiv:2612.37570, ICLR 2027). |
 | **Acceptable use policy** | N/A |
 
 ## 1. Model overview
@@ -83,7 +83,7 @@ Because FocalRL-9B and FocalRL-4B are explicitly fine-tuned to ingest and act up
 
 ## 3. Quality and performance evaluation
 
-Scores (%) below are reported from Table 1 of *Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning*. Both checkpoints leverage their 262,144-token context window to perform long-horizon multi-turn web research across up to 200 turns.
+Scores (%) below are reported from Table 1 of [*Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning*](https://arxiv.org/abs/2612.37570). Both checkpoints leverage their 262,144-token context window to perform long-horizon multi-turn web research across up to 200 turns.
 
 | Benchmark | FocalRL-9B | FocalRL-4B |
 | --- | ---: | ---: |

@@ -1,6 +1,8 @@
 # Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning
 
-[Overview](#overview) · [Results](#results) · [Data](#data) · [Getting Started](#getting-started) · [Training](docs/training.md) · [Evaluation](docs/evaluation.md) · [Deep Research](docs/deep_research.md) · [SWE](docs/swe.md)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.37570-b31b1b?logo=arxiv)](https://arxiv.org/abs/2612.37570) [![Hugging Face Models](https://img.shields.io/badge/Hugging%20Face-Models-ffd21e?logo=huggingface)](https://huggingface.co/XingYing-stack/models?search=FocalRL)
+
+[Overview](#overview) · [Results](#results) · [Data](#data) · [Getting Started](#getting-started) · [Training](docs/training.md) · [Evaluation](docs/evaluation.md) · [Deep Research](docs/deep_research.md) · [SWE](docs/swe.md) · [Citation](#citation)
 
 FocalRL is a simple, general credit assignment method for training long-horizon LLM agents with reinforcement learning. It identifies consequential errors in failed trajectories, resumes from the corresponding pre-error states, and trains on short continuations scored against task-specific repair rubrics.
 
@@ -44,10 +46,10 @@ Benchmark scores (%) across five benchmarks:
 | DR-Venus | 4B | 29.1 | 37.7 | 74.7 | 40.7 | 64.4 |
 | AgentCPM-Explore | 4B | 24.1 | 29.1 | 70.0 | 34.0 | 63.9 |
 | ABSeeker | 4B | 37.3 | 39.1 | 77.0 | 46.0 | 81.6 |
-| **FocalRL-4B** | **4B** | **41.3** | **46.1** | **78.0** | **48.0** | **82.5** |
+| [**FocalRL-4B**](https://huggingface.co/XingYing-stack/FocalRL-4B) | **4B** | **41.3** | **46.1** | **78.0** | **48.0** | **82.5** |
 | WebExplorer-8B-RL | 8B | 15.7 | 32.0 | 53.7 | 23.0 | 50.0 |
 | MiroThinker-v1.0-8B | 8B | 31.1 | 40.2 | 60.6 | — | 66.4 |
-| **FocalRL-9B** | **9B** | **57.9** | **56.1** | **82.0** | **49.0** | **84.5** |
+| [**FocalRL-9B**](https://huggingface.co/XingYing-stack/FocalRL-9B) | **9B** | **57.9** | **56.1** | **82.0** | **49.0** | **84.5** |
 
 ### Software engineering
 
@@ -142,3 +144,15 @@ This project may contain trademarks or logos for projects, products, or services
 ## License
 
 FocalRL is licensed under the [MIT License](LICENSE). Third-party components included in this repository retain their respective licenses; see [NOTICE](NOTICE).
+
+## Citation
+
+```bibtex
+@inproceedings{fan2027focalrl,
+  title={Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning},
+  author={Shengda Fan and Zihao Tang and Shengze Huang and Murong Ma and Haizhen Huang and Weiwei Deng and Yeyun Gong and Jian Jiao and Yankai Lin},
+  booktitle={The Fifteenth International Conference on Learning Representations},
+  year={2027},
+  url={https://arxiv.org/abs/2612.37570}
+}
+```
